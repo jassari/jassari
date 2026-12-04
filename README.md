@@ -1,3 +1,5 @@
+![From business problem to production. AI Agents, Software Engineering, AWS](banner.png)
+
 # Hi, I'm Jassar David Issa
 
 **Business-minded software engineer · AI engineer · Medellín, Colombia**
